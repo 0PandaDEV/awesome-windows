@@ -383,6 +383,7 @@ More information in CLAUDE.md and llms.txt.
 * [Kaas](https://github.com/0xfrankz/Kaas) - Privacy-focused LLM client for multiple AI services. ![Open-Source Software](/assets/opensource.svg)
 * [KatMouse](https://www.ehiti.de/katmouse/) - Universal scrolling utility for Windows.
 * [Keywiz](https://mularahul.github.io/keyviz/) - Real-time keystroke visualization tool. [![Open-Source Software][oss]](https://github.com/mulaRahul/keyviz)
+* [Lumeen](https://lumeen.abunayem.com/) - 100% free, zero-telemetry Dynamic Island & notch utility for Windows 10 & 11 with media controls, calendar & Pomodoro hub, file shelf, and offline prayer timeline. [![Open-Source Software][oss]](https://github.com/devabunayem/lumeen)
 * [MultiCommander](https://multicommander.com/) - Professional file manager.
 * [Nani Translate](https://nani.now) - Fast AI translator that explains and refines your phrasing.
 * [Ninite](https://ninite.com/) - Streamlined software installation utility.
