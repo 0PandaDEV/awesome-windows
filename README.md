@@ -491,6 +491,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [SDelete](https://technet.microsoft.com/en-us/sysinternals/sdelete.aspx) - Secure file deletion command-line utility.
 * [Servy](https://github.com/aelassas/servy) - A tool to turn any app into a native Windows service with powerful configuration and management options (a modern alternative to NSSM and WinSW).
 * [SpeedCrunch](https://speedcrunch.org/) - Powerful scientific calculator. [![Open-Source Software][oss]](https://bitbucket.org/heldercorreia/speedcrunch/)
+* [SSD Sentinel](https://yuefdev.github.io/ssd-sentinel/) - Free, open-source SSD & HDD health monitor with SMART endurance forecasting, Direct-I/O benchmarking, LBA surface scanning, and read-only NTFS file recovery. [![Open-Source Software][oss]](https://github.com/yuefdev/ssd-sentinel)
 * [SyncThing](https://syncthing.net/) - Peer-to-peer file synchronization tool. [![Open-Source Software][oss]](https://github.com/syncthing/syncthing)
 * [TaskSlinger](https://taskslinger.net/) - A fast, native Windows Task Manager replacement with process monitoring, performance graphs, services, startup apps, and network connections. ![paid]
 * [Twinkle Tray](https://twinkletray.com/) - Easily manage the brightness levels of multiple monitors. [![Open-Source Software][oss]](https://github.com/xanderfrangos/twinkle-tray)
