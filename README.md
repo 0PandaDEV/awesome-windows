@@ -345,6 +345,7 @@ More information in CLAUDE.md and llms.txt.
 - [Highlight Vault](http://highlightvaultapp.netlify.app) - Free Windows app that imports Kindle/Kobo highlights into a searchable local library, with export and an optional paid Pro upgrade.
 * [Inkdrop](https://www.inkdrop.info/) - Markdown-focused note-taking application.
 * [Joplin](https://joplinapp.org/) - Open-source note-taking app with Markdown support, cross-device sync and encryption. [![Open-Source Software][oss]](https://github.com/laurent22/joplin)
+* [Knovum](https://madebyzan.github.io/knovum/) - Local-first knowledge base that keeps notes, PDFs and recordings on the machine, transcribes and OCRs them on device, and cites the page or timestamp behind each answer. [![Open-Source Software][oss]](https://github.com/madebyzan/knovum)
 * [Logseq](https://logseq.com/) - Privacy-first, open-source knowledge base that works on top of local plain-text Markdown and Org-mode files. [![Open-Source Software][oss]](https://github.com/logseq/logseq)
 * [Notion](https://www.notion.so/) - All-in-one workspace for notes, project management, documents, and collaboration.
 * [Obsidian](https://obsidian.md/) - A powerful knowledge base on top of a local folder of plain text Markdown files.
