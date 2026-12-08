@@ -206,6 +206,8 @@ More information in CLAUDE.md and llms.txt.
 * [OpenShell](https://github.com/Open-Shell/Open-Shell-Menu) - Restores traditional Start Menu interface. ![Open-Source Software](/assets/opensource.svg)
 * [EarTrumpet](https://eartrumpet.app/) - Controls volume per application. [![Open-Source Software][oss]](https://github.com/File-New-Project/EarTrumpet)
 * [FluentFlyout](https://fluentflyout.com/) - Displays media controls, lock key status and taskbar widgets in native-looking Fluent 2 flyouts. [![Open-Source Software][oss]](https://github.com/unchihugo/FluentFlyout)
+* [KimiCat](https://kimicat.lol/) - Free, Microsoft Store Certified typing cat desktop pet & OBS overlay with 1-click 2.5D custom skins and Password Privacy Guard.
+* [KimiFish](https://fish.kimicat.lol/) - Free 3D hand-drawn desktop aquarium where your doodles swim live as a floating tank or Windows desktop wallpaper.
 * [QTTabBar](https://qttabbar.wikidot.com/) - Adds tabs to Explorer.
 * [Rainmeter](https://www.rainmeter.net/) - Displays customizable skins and widgets. [![Open-Source Software][oss]](https://github.com/rainmeter/rainmeter)
 * [Shell](https://nilesoft.org) - Powerful, free, open source context menu manager ![oss]
