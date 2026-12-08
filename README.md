@@ -21,7 +21,7 @@ More information in CLAUDE.md and llms.txt.
 >
 > **Submission criteria:** A project must have at least **100 GitHub stars** and be at least a month old (30+ days since the first commit). Projects that don't meet this are not accepted. Some exceptions are made for paid closed source software but generally opensource is encuraged.
 
-###### Check out my projects
+###### Check out my projects · <a href="https://discord.gg/8qUzCBydmC">Discord</a>
 
 <table>
   <tbody>
