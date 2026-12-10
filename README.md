@@ -533,6 +533,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [DevHub](https://devhubapp.com/) - GitHub notifications on your desktop as a tray app. [![Open-Source Software][oss]](https://github.com/devhubapp/devhub)
 * [Fork](https://git-fork.com/) - Fast and friendly Git client for Windows and Mac.
 * [Git Extensions](https://gitextensions.github.io/) - Powerful and user-friendly Git UI. [![Open-Source Software][oss]](https://github.com/gitextensions/gitextensions)
+* [GitHalo](https://github.com/chobitsX/githalo) - Native Rust and GPUI Git client with multi-repo sync board, interactive rebase, 3-way conflict editor, and worktrees. ![Open-Source Software](/assets/opensource.svg)
 * [GitHub Desktop](https://desktop.github.com/) - Electron-based GitHub client. [![Open-Source Software][oss]](https://github.com/desktop/desktop)
 * [GitKraken](https://www.gitkraken.com/) - Cross-platform Git client with intuitive interface.
 * [GitLight](https://github.com/colinlienard/gitlight) - Open-source GitHub & GitLab notifications client. ![Open-Source Software](/assets/opensource.svg)
