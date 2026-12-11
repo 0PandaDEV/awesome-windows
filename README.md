@@ -384,6 +384,7 @@ More information in CLAUDE.md and llms.txt.
 * [Kaas](https://github.com/0xfrankz/Kaas) - Privacy-focused LLM client for multiple AI services. ![Open-Source Software](/assets/opensource.svg)
 * [KatMouse](https://www.ehiti.de/katmouse/) - Universal scrolling utility for Windows.
 * [Keywiz](https://mularahul.github.io/keyviz/) - Real-time keystroke visualization tool. [![Open-Source Software][oss]](https://github.com/mulaRahul/keyviz)
+* [MortisBox](https://emperorduck88.github.io/MortisBox/) - Lightweight (~4MB), offline-first portable desktop toolbox combining Snipaste + OBS + CapCut (lite) + DeskPins + Ditto (screenshot, native OCR, high-FPS recording, multi-track video editor, F4 window pin, clipboard, notes & reminders). [![Open-Source Software][oss]](https://github.com/emperorduck88/MortisBox)
 * [MultiCommander](https://multicommander.com/) - Professional file manager.
 * [Nani Translate](https://nani.now) - Fast AI translator that explains and refines your phrasing.
 * [Ninite](https://ninite.com/) - Streamlined software installation utility.
