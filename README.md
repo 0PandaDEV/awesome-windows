@@ -329,6 +329,7 @@ More information in CLAUDE.md and llms.txt.
 * [Jan](https://jan.ai) - Offline private AI assistant with CPU/GPU support. [![Open-Source Software][oss]](https://github.com/janhq/jan)
 * [LM Studio](https://lmstudio.ai/) - Discover, download, and run local LLMs with a user-friendly interface.
 * [Ollama](https://ollama.com/) - Get up and running with large language models locally via command line. [![Open-Source Software][oss]](https://github.com/ollama/ollama)
+* [Wombow](https://wombow.com/download) - Calm AI gaming companion for Windows 10/11 with an optional floating wombat overlay, custom personality, BYOK voice, free weekly cloud hours, and a built-in local mode that runs on your own 12 GB+ GPU with no time limit.
 
 ## Networking
 
