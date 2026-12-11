@@ -334,6 +334,7 @@ More information in CLAUDE.md and llms.txt.
 
 * [Fiddler](https://www.telerik.com/fiddler) - Web debugging proxy.
 * [MoonProxy](https://moonproxy.app) - An open-source cross-platform FRP desktop GUI client for macOS and Windows. [![Open-Source Software][oss]](https://github.com/MoonProxyHQ/moonproxy-desktop)
+* [Multron Download Manager](https://github.com/Multron-Community/Multron-Download-Manager) - Multi-connection download manager with yt-dlp and BitTorrent support.
 * [Nmap](https://nmap.org/) - A free, open-source network scanner used for discovering hosts, services, and vulnerabilities on computer networks through advanced port scanning and OS detection techniques. [![Open-Source Software][oss]](https://github.com/nmap/nmap)
 * [Sniffnet](https://sniffnet.net/) - Network monitoring tool to help you easily keep track of your Internet traffic. [![Open-Source Software][oss]](https://github.com/GyulyVGC/sniffnet)
 * [TapMap](https://tip.no/tapmap/) - Visualizes your computer’s internet connections in real time on an interactive world map, with local activity history to help you explore connection patterns. [![Open-Source Software][oss]](https://github.com/olalie/tapmap)
