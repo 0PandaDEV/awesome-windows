@@ -444,6 +444,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [ShareX](https://getsharex.com/) - Powerful, open-source screenshot and screen recording tool with advanced editing options. [![Open-Source Software][oss]](https://github.com/ShareX/ShareX) ![star]
 
 ## Security
+* [Wiretap](https://github.com/aixisstudio/Wiretap) - Open-source network monitor and application firewall that correlates outbound traffic with user presence. [![Open-Source Software][oss]](https://github.com/aixisstudio/Wiretap)
 
 * [AdwCleaner](https://toolslib.net/downloads/viewdownload/1-adwcleaner/) - Removal tool for adware, PUP/LPI, toolbars and hijackers.
 * [Bitdefender](https://www.bitdefender.com/) - Comprehensive malware protection suite.
