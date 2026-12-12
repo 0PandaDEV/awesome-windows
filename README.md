@@ -258,6 +258,7 @@ More information in CLAUDE.md and llms.txt.
 
 ## File Management
 
+* [A File Manager](https://software.awam.wang/a-file-manager/) - Dual-pane file manager with persistent workspaces and one-click MCP/Skill setup for AI agents. [![Open-Source Software][oss]](https://github.com/awamwang/a-file-manager)
 * [Everything](https://www.voidtools.com/) - Instant file search utility.
 * [File Converter](https://file-converter.io/) - A simple tool to convert and compress files using the context menu in windows explorer. [![Open-Source Software][oss]](https://github.com/Tichau/FileConverter) 
 * [File pilot](https://filepilot.tech/) - Next-gen file explorer. Engineered entirely from scratch for light-speed performance, featuring a modern and robust interface.
