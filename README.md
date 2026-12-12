@@ -241,6 +241,7 @@ More information in CLAUDE.md and llms.txt.
 * [Git](https://git-scm.com) - Git a distributed version control system that can manage source code reposistories including versioning, syncing, and cloning. [![Open-Source Software][oss]](https://github.com/git/git)
 * [Kunobi](https://kunobi.ninja) - Kubernetes management app written in Rust with MCP integration.
 * [Mamp](https://www.mamp.info/en/) - Runs Apache, MySQL and PHP stack locally.
+* [Openbar](https://openbar.run) - Shows Claude Code, Codex and other coding agent sessions in a small island at the top of the screen, where you can allow commands, answer questions and reply without switching to the terminal. [![Open-Source Software][oss]](https://github.com/wrr-studio/OpenBar)
 * [Pieces](https://pieces.app/) - Uses AI to help capture, organize and reuse code snippets and dev resources.
 * [Velocity](https://velocity.silverlakesoftware.com/) - Browses and searches API documentation without internet connection.
 * [Xampp](https://www.apachefriends.org/index.html) - Bundles Apache, MariaDB, PHP and Perl for local development.
