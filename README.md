@@ -375,6 +375,7 @@ More information in CLAUDE.md and llms.txt.
 
 ## Productivity
 
+* [ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber) - Offline audio and video transcription to text and SRT with Qwen3-ASR or faster-whisper. [![Open-Source Software][oss]](https://github.com/Yang-YTY123/asr-transcriber)
 * [AutoHotkey](https://autohotkey.com/) - Automation scripting language for Windows. ![Open-Source Software](/assets/opensource.svg)
 * [Beetroot](https://max.nardit.com/beetroot) - Manages clipboard history with AI text transforms and OCR extraction. [![Open-Source Software][oss]](https://github.com/mnardit/beetroot-releases)
 * [Cold Turkey](https://getcoldturkey.com) - Website blocker with strict enforcement mechanisms.
