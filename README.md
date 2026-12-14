@@ -556,6 +556,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [Shotcut](https://www.shotcut.org/download/) - Video editor with native timeline filtering. [![Open-Source Software][oss]](https://github.com/mltframework/shotcut)
 * [Shutter Encoder](https://www.shutterencoder.com/) - Converts between hundreds of media formats with processing options.
 * [VLC](https://www.videolan.org/vlc/index.html) - Plays damaged/incomplete media files and network streams. [![Open-Source Software][oss]](https://github.com/videolan/vlc)
+* [TubeRadar Pro](https://github.com/sonivra-labs/tuberadar-pro) - Standalone Windows desktop YouTube SEO, 18-country autocomplete keyword research, and breakout outlier finder using BYOK YouTube Data API v3.
 
 ## Virtualization
 
