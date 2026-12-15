@@ -417,6 +417,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [AnyDesk](https://anydesk.com/) - Free and lightweight remote access solution for ease of use.
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - Open-source GameStream client for Windows, Mac, Linux, and Steam Link. [![Open-Source Software][oss]](https://github.com/moonlight-stream/moonlight-qt) ![star]
 * [Parsec](https://parsec.app/) - High-performance remote desktop solution with 4k streaming at 60fps and low latency. ![star]
+* [PC Control Center](https://ilgrandeg1anfi1-hue.github.io/pc-control-center/) - Self-hosted Windows 10/11 remote desktop (H.264 + Opus WebRTC), 1s hardware sensors, phone as 2nd screen/webcam, routines, and 15-tool MCP server over private Tailscale. [![Open-Source Software][oss]](https://github.com/ilgrandeg1anfi1-hue/pc-control-center)
 * [RealVNC](https://www.realvnc.com) - Secure remote access for desktop and mobile devices.
 * [RoyalTSX](https://www.royalapps.com/ts/win/features) - Remote access tool for IT professionals, supporting multiple protocols.
 * [RustDesk](https://rustdesk.com/) - Open-source remote desktop software with a focus on simplicity and security. [![Open-Source Software][oss]](https://github.com/rustdesk/rustdesk)
