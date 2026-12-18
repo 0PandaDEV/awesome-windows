@@ -430,6 +430,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 
 * [Fraps](https://www.fraps.com/) - DirectX/OpenGL game recording utility.
 * [LICEcap](https://www.cockos.com/licecap/) - Animated GIF screen capture tool.
+* [Native Screen](https://nativescreen.app/) - Screen recorder and editor for polished demos, with automatic zooms, a smooth cursor, blur masks and local captions. [![Open-Source Software][oss]](https://github.com/maitrungduc1410/NativeScreen)
 * [OBS Studio](https://obsproject.com/) - Free and open source software for video recording and live streaming. [![Open-Source Software][oss]](https://github.com/obsproject/obs-studio) ![star]
 * [Snipping Tool](https://support.microsoft.com/en-in/help/13776/windows-use-snipping-tool-to-capture-screenshots) - Built-in Windows screenshot utility.
 * [YAKC](https://github.com/iammodev/YAKC) - Keystroke and mouse-click visualizer for screencasts, streaming and presentations. [![Open-Source Software][oss]](https://github.com/iammodev/YAKC)
