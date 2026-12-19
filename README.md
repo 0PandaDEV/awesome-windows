@@ -483,6 +483,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [LightBulb](https://github.com/Tyrrrz/LightBulb) - Adaptive screen brightness utility.
 * [LocalSend](https://localsend.org/) - Free, open-source and cross-platform app that allows you to securely share files and messages with nearby devices over your local network without needing an internet connection. [![Open-Source Software][oss]](https://github.com/localsend/localsend)
 * [MultiDrive](https://multidrive.io/) - Free app to clone, erase, backup drives.
+* [NekoDrop](https://nekodrop.studiozhe.com/) - Native Apple AirDrop (AWDL), Android Quick Share, Xiaomi Interconnectivity, and LocalSend on Windows using your built-in Wi-Fi card while staying online. [![Open-Source Software][oss]](https://github.com/zheznanohana/nekodrop)
 * [neohtop](https://github.com/Abdenasser/neohtop) - Modern system monitor built with Svelte and Rust. ![Open-Source Software](/assets/opensource.svg) ![star]
 * [Nirsoft](https://www.nirsoft.net/utils/index.html) - Collection of utility softwares.
 * [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/install) - Microsoft's power user toolkit. [![Open-Source Software][oss]](https://github.com/microsoft/PowerToys)
