@@ -327,6 +327,7 @@ More information in CLAUDE.md and llms.txt.
 
 ## Local AI
 
+* [Freedive](https://github.com/wawo-123/freedive) - Native Windows full-duplex voice and real-time desktop AI agent with offline Whisper/Qwen3-ASR speech input, UIA + OCR screen grounding, and standalone x64 MSI installer. [![Open-Source Software][oss]](https://github.com/wawo-123/freedive)
 * [Jan](https://jan.ai) - Offline private AI assistant with CPU/GPU support. [![Open-Source Software][oss]](https://github.com/janhq/jan)
 * [LM Studio](https://lmstudio.ai/) - Discover, download, and run local LLMs with a user-friendly interface.
 * [Ollama](https://ollama.com/) - Get up and running with large language models locally via command line. [![Open-Source Software][oss]](https://github.com/ollama/ollama)
