@@ -408,6 +408,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [Cloudflare WARP](https://1.1.1.1) - Fast, free VPN and DNS.
 * [Mullvad VPN](https://mullvad.net) - No-logs Sweden VPN service.
 * [ProtonVPN](https://protonvpn.com/) - High-speed Swiss VPN that safeguards your privacy. ![star]
+* [Sing-Box Launcher](https://github.com/Leadaxe/singbox-launcher) - GUI client for sing-box with subscriptions and routing rules. [![Open-Source Software][oss]](https://github.com/Leadaxe/singbox-launcher)
 * [Tailscale](https://tailscale.com/) - Zero config VPN for building secure networks. ![star]
 * [Twingate](https://www.twingate.com/) - Modern zero trust network access solution.
 * [Windscribe](https://windscribe.com/) - VPN service that's fast, reliable, & effective.
