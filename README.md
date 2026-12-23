@@ -177,6 +177,7 @@ More information in CLAUDE.md and llms.txt.
 
 ## Communication
 
+* [Alook](https://alook.ai) - Open-source team and community chat app with unlimited channels, DMs, zero per-seat fees, and optional local AI coding agent rooms. [![Open-Source Software][oss]](https://github.com/alookai/alook)
 * [LegCord](https://legcord.app/) - Discord client with Vencord and shelter integration. [![Open-Source Software][oss]](https://github.com/legcord/legcord)
 * [Beeper](https://beeper.com) - Combines WhatsApp, Slack, Telegram, Signal, X, Instagram, SMS into one app.
 * [Discord](https://discordapp.com) - Voice and text chat platform.
