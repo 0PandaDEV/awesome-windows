@@ -552,6 +552,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [mpv](https://mpv.io/) - Script-based media player with extensive keyboard controls. [![Open-Source Software][oss]](https://github.com/mpv-player/mpv) ![star]
 * [Olive Video Editor](https://www.olivevideoeditor.org/) - Node-based video editor with real-time effects. [![Open-Source Software][oss]](https://github.com/olive-editor/olive)
 * [PotPlayer](https://potplayer.tv/) - Media player with hardware acceleration and streaming capabilities.
+* [rpv](https://github.com/pedronalis/rpv) - Local video player written in Rust and Vulkan 1.3 without FFmpeg, with grain-preserving 2x anime restoration and camera-pan interpolation. [![Open-Source Software][oss]](https://github.com/pedronalis/rpv)
 * [Screenbox](https://github.com/huynhsontung/Screenbox) - Windows-optimized media player based on LibVLC. [![Open-Source Software][oss]](https://github.com/huynhsontung/Screenbox)
 * [ScreenToGif](https://www.screentogif.com/) - Records screen areas and saves as GIF or video. [![Open-Source Software][oss]](https://github.com/NickeManarin/ScreenToGif/)
 * [Shotcut](https://www.shotcut.org/download/) - Video editor with native timeline filtering. [![Open-Source Software][oss]](https://github.com/mltframework/shotcut)
