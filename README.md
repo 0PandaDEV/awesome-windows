@@ -300,6 +300,7 @@ More information in CLAUDE.md and llms.txt.
 * [Blender](https://www.blender.org/) - Professional 3D creation suite. [![Open-Source Software][oss]](https://developer.blender.org/)
 * [Ente Photos](https://ente.io/) - Store and share your photos with absolute privacy. [![Open-Source Software][oss]](https://github.com/ente-io/ente)
 * [Figma](https://www.figma.com/) - Collaborative interface design tool. ![star]
+* [FlyPhotos](https://github.com/riyasy/FlyPhotos) - Fast, lightweight image viewer built with WinUI 3 and Fluent Design. ![Open-Source Software](/assets/opensource.svg)
 * [GIMP](https://www.gimp.org/) - Feature-rich image editor. [![Open-Source Software][oss]](https://www.gimp.org/source/)
 * [Inkscape](https://inkscape.org/en/) - Professional vector graphics editor. [![Open-Source Software][oss]](https://gitlab.com/inkscape/inkscape)
 * [Krita](https://krita.org/) - Professional digital painting program. [![Open-Source Software][oss]](https://krita.org/en/download/krita-desktop/)
