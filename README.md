@@ -508,6 +508,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [Cmder](https://cmder.app) - Console emulator with clink shell integration. [![Open-Source Software][oss]](https://github.com/cmderdev/cmder)
 * [ConEmu](https://github.com/Maximus5/ConEmu) - Customizable terminal with tabs, splits, and quake-style dropdown.
 * [FluentTerminal](https://github.com/felixse/FluentTerminal) - UWP-based modern terminal emulator.
+* [Hatoba](https://hatoba.fog.moe) - Cross-platform SSH client with SFTP, port forwarding and encrypted sync. [![Open-Source Software][oss]](https://github.com/scarletkc/Hatoba)
 * [Kitty](https://www.9bis.net/kitty/) - Enhanced PuTTY with additional features.
 * [MobaXterm](https://mobaxterm.mobatek.net/) - Enhanced terminal with X server and SSH client.
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) - SSH and telnet client.
