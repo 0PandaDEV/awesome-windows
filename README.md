@@ -420,6 +420,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - Open-source GameStream client for Windows, Mac, Linux, and Steam Link. [![Open-Source Software][oss]](https://github.com/moonlight-stream/moonlight-qt) ![star]
 * [Parsec](https://parsec.app/) - High-performance remote desktop solution with 4k streaming at 60fps and low latency. ![star]
 * [RealVNC](https://www.realvnc.com) - Secure remote access for desktop and mobile devices.
+* [Remote Control](https://github.com/Peteroooooooo/remote-control) - Account-free, P2P-first cross-platform remote desktop, terminal, file transfer, and AI agent control built in Rust over QUIC. [![Open-Source Software][oss]](https://github.com/Peteroooooooo/remote-control)
 * [RoyalTSX](https://www.royalapps.com/ts/win/features) - Remote access tool for IT professionals, supporting multiple protocols.
 * [RustDesk](https://rustdesk.com/) - Open-source remote desktop software with a focus on simplicity and security. [![Open-Source Software][oss]](https://github.com/rustdesk/rustdesk)
 * [Steam Link](https://store.steampowered.com/app/353380/Steam_Link/) - Play your Steam games across devices using the Steam Link app.
