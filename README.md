@@ -469,6 +469,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 
 * [Advanced Renamer](https://www.advancedrenamer.com/) - Batch file renamer with support for metadata and regex.
 * [balenaEtcher](https://etcher.balena.io/) - Flash OS images to SD cards & USB drives safely and easily. [![Open-Source Software][oss]](https://github.com/balena-io/etcher)
+* [BatTray](https://mertbak.github.io/battray/) - Lightweight native Rust and Win32 taskbar battery widget for wireless mice, headsets, keyboards, AirPods, controllers, and Bluetooth devices. [![Open-Source Software][oss]](https://github.com/MertBak/battray)
 * [BleachBit](https://www.bleachbit.org/) - BleachBit is a free and open-source system cleaner designed to free up disk space. [![Open-Source Software][oss]](https://github.com/bleachbit/bleachbit)
 * [CleanMyPC](https://macpaw.com/cleanmypc) - System cleanup and optimization utility. ![paid]
 * [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html) - CPU monitoring and information tool.
