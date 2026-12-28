@@ -238,6 +238,7 @@ More information in CLAUDE.md and llms.txt.
 
 ## Developer Utilities
 
+* [bank-statement-audit](https://github.com/n9896027/bank-statement-audit) - Offline, zero-network Python CLI that audits exported bank statements (QBO, OFX, IIF, CSV) for exact-cent balance errors and duplicate FITIDs, with a 30-PDF synthetic benchmark. [![Open-Source Software][oss]](https://github.com/n9896027/bank-statement-audit)
 * [Cacher](https://www.cacher.io/) - Syncs and organizes code snippets with Gist integration and IDE plugins.
 * [Git](https://git-scm.com) - Git a distributed version control system that can manage source code reposistories including versioning, syncing, and cloning. [![Open-Source Software][oss]](https://github.com/git/git)
 * [Kunobi](https://kunobi.ninja) - Kubernetes management app written in Rust with MCP integration.
