@@ -459,6 +459,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 * [IIS Crypto](https://www.nartac.com/Products/IISCrypto) - Windows encryption protocol configuration utility.
 * [Malwarebytes](https://www.malwarebytes.org/) - Advanced threat protection and removal.
 * [NetLimiter](https://www.netlimiter.com) - Internet traffic control and monitoring tool.
+* [Smart Downloader](https://smart-downloader.com/) - Live official Windows & macOS software download link verifier and browser extension that filters out fake download ads and adware mirrors (zero hosted files). [![Open-Source Software][oss]](https://github.com/guanjianlujing20/smart-downloader-extension)
 * [SpyBot](https://www.safer-networking.org/) - Malware and spyware detection and removal.
 * [System Explorer](https://systemexplorer.net) - Enhanced task manager with advanced system monitoring.
 * [Tor Project](https://www.torproject.org/) - Anonymous communication network. [![Open-Source Software][oss]](https://github.com/TheTorProject)
