@@ -145,6 +145,7 @@ More information in CLAUDE.md and llms.txt.
 ## CAD
 
 * [FreeCAD](https://www.freecad.org) - FreeCAD offers tools to produce, export and edit solid, full-precision models, export them for 3D printing or CNC machining
+* [Outprinted](https://outprinted.com) - Local parametric 3D CAD workbench and MCP server combining editable build123d Python, Netgen/NGSolve linear-elastic FEA, MuJoCo rigid-body physics trials, and bundled OrcaSlicer 2.4.2 slicing. [![Open-Source Software][oss]](https://github.com/outprinted/outprinted)
 
 ## Cloud Storage
 
