@@ -210,6 +210,7 @@ More information in CLAUDE.md and llms.txt.
 * [QTTabBar](https://qttabbar.wikidot.com/) - Adds tabs to Explorer.
 * [Rainmeter](https://www.rainmeter.net/) - Displays customizable skins and widgets. [![Open-Source Software][oss]](https://github.com/rainmeter/rainmeter)
 * [Shell](https://nilesoft.org) - Powerful, free, open source context menu manager ![oss]
+* [SpaceEye](https://spaceeye.app) - Live weather satellite imagery as your desktop wallpaper. [![Open-Source Software][oss]](https://github.com/KYDronePilot/SpaceEye)
 * [Sucrose Wallpaper Engine](https://github.com/Taiizor/Sucrose) - A live wallpaper app, a free and opensource alternative to Wallpaper Engine. [![Open-Source Software][oss]](https://github.com/Taiizor/Sucrose)
 * [Talkdedsec Visual](https://github.com/Talkdedsec1/tlk-visual) - Adjusts screen brightness, contrast, gamma and colour temperature in real time. [![Open-Source Software][oss]](https://github.com/Talkdedsec1/tlk-visual)
 * [Themia](https://themia.app) - Displays transparent, customizable widgets on your desktop.
