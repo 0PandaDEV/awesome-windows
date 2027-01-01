@@ -308,6 +308,7 @@ More information in CLAUDE.md and llms.txt.
 * [Oculante](https://github.com/woelper/oculante) - Lightweight, fast and simple image viewer written in rust. ![Open-Source Software](/assets/opensource.svg) ![star]
 * [Paint.NET](https://www.getpaint.net/index.html) - Feature-rich image editing tool.
 * [pngquant](https://pngquant.org/) - Command-line PNG compression utility.
+* [ViewRS](https://github.com/pandaJS404/ViewRS) - Fast, minimalist GPU-accelerated image viewer written in Rust and GPUI with 24 RAW previews, SVG/JXL/AVIF, native OCR, and EXIF/AI metadata. ![Open-Source Software](/assets/opensource.svg)
 
 ## IDEs
 
